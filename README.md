@@ -143,5 +143,5 @@ you are here
 For the version on the toolshed, check out the [dev branch](https://github.com/QChASM/ChimAARON/tree/dev)
 
 ## Contact
-If you have any questions, feel free to contact us at qchasm@uga.edu
+If you have any questions, feel free to contact us at help@qchasm.org
 
